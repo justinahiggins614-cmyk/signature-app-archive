@@ -2,7 +2,7 @@
  "site": "The Signature App Archive",
  "site_id": "SIGNATURE-APP-ARCHIVE",
  "api_version": "1.0",
- "apps": 1283564,
+ "apps": 1285672,
  "goal": 1000000,
  "categories": [
   {
@@ -198,9 +198,9 @@
  "ai_manifest": "ai-manifest.json",
  "llms": "llms.txt",
  "schema_version": "JAH-APP-RECORD/1.0",
- "index_sha256": "4b6b5bffcec938d0a7a820918ff3cecd2d969a32b646b97da75f5552d4557007",
+ "index_sha256": "b89627271ba7ca88cf2e0a971c7cfb4e46b677ae7646cd5be8b83484129230cb",
  "app_engine_version": "802a3589548a5cca",
- "generated_at": "2026-12-19T00:14:06.483237+00:00",
+ "generated_at": "2026-12-19T02:13:54.345389+00:00",
  "deep_links": {
   "app": "?app=JAH-APP-000001",
   "category": "?cat=word"
