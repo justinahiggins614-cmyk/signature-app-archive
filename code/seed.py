@@ -66,6 +66,12 @@ def main():
         print("  %s: seeds %d..%d" % (key, start, start + a.per_cat - 1), flush=True)
 
     chunks = manifest["chunks"]
+    # Guard (2026-12-29): manifest must account for every existing row, or
+    # rewriting the tail chunk would silently drop rows. Fail loud instead.
+    expected_chunks = (base_index + CHUNK_SIZE - 1) // CHUNK_SIZE
+    if len(chunks) != expected_chunks:
+        raise SystemExit("manifest chunks %d != expected %d for count %d — refusing to seed"
+                         % (len(chunks), expected_chunks, base_index))
     buf = []
     if chunks:
         last = chunks[-1]
